@@ -66,14 +66,14 @@ const G=['gold','Gold','#f4a925'],S=['silver','Silver','#c8c8c8'];
 const P=[
 ['veena','Veena Ganesha','Ganesha’s trunk wrapped around a veena, on a square base.',[G,S]],
 ['ganesha','Classic Ganesha','Smooth, simple seated Ganesha.',[G,S,['sandal','Sandal','#e3d3a1']]],
-['bal','Bal Ganesha idol','Little smiling Ganesha with a modak, to stand on a shelf or desk.',[S,G,['white','White','#ffffff']]],
+['bal','Bal Ganesha idol','Little smiling Ganesha with a modak, to stand on a shelf or desk.',[G,S,['white','White','#ffffff']]],
 ['balkey','Bal Ganesha keychain','The same smiling Ganesha with a key ring, for keys or a bag.',[G,S,['white','White','#ffffff']]],
-['box','Kalasam kumkum chimizh','Two compartments for manjal and kumkum, with a kalasam lid.',[['red','Red and yellow','linear-gradient(90deg,#d8232f 50%,#f2dc1c 50%)'],G,S]],
+['box','Kalasam kumkum chimizh','Two compartments for manjal and kumkum, with a kalasam lid.',[G,S,['red','Red and yellow','linear-gradient(90deg,#d8232f 50%,#f2dc1c 50%)']]],
 ['murugan','Murugan with twin cups','Seated Murugan with vel and a cup on each side.',[G,S]],
 ['lakshmi','Lakshmi lotus bowl','Lakshmi holding a lotus bowl for flowers, kumkum or an LED tealight.',[G,S]],
-['gopuram','Temple gopuram','Tiered South Indian temple tower.',[['duo','Yellow and grey','linear-gradient(#f2c14e 60%,#8d9aa6 60%)'],G,S]],
+['gopuram','Temple gopuram','Tiered South Indian temple tower.',[G,S,['duo','Yellow and grey','linear-gradient(#f2c14e 60%,#8d9aa6 60%)']]],
 ['nandi','Mini Nandi','Palm-size resting Nandi.',[G,S]],
-['planter','Textured planter','Planter pot with a fine textured finish. Plant shown for display.',[['white','White','#ffffff']]]];
+['planter','Textured planter','Planter pot with a fine textured finish. Plant shown for display.',[G,S,['white','White','#ffffff']]]];
 const $=i=>document.getElementById(i),K='t3t-picks-2',by=Object.fromEntries(P.map(p=>[p[0],p])),sel={};let q={};
 for(const p of P)sel[p[0]]=p[3][0][0];
 try{const s=JSON.parse(localStorage.getItem(K)||'{}');for(const p of P)for(const c of p[3]){const i=p[0]+'-'+c[0];if(s[i]>0){q[i]=Math.min(9999,s[i]|0)}}}catch(e){}
